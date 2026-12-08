@@ -170,4 +170,9 @@ The submitted data is stored in the students table of the studentapp database on
 
 ## Conclusion
 
-This project demonstrates how to deploy a Java web application on AWS using a secure 3-tier architecture. Nginx serves as the public entry point, Tomcat runs the application in a private subnet, and the data is stored reliably in a managed MariaDB database on Amazon RDS. The Input, Output and Database screenshots confirm that the full flow works end to end: registration form, backend processing and data storage. I
+This project demonstrates how to deploy a Java web application on AWS using a secure 3-tier architecture. Nginx serves as the public entry point, Tomcat runs the application in a private subnet, and the data is stored reliably in a managed MariaDB database on Amazon RDS. The Input, Output and Database screenshots confirm that the full flow works end to end: registration form, backend processing and data storage.
+
+
+
+## Auther 
+### Darshan Patil  
